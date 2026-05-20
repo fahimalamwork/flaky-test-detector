@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="checkout" tests="3" failures="1">
+    <testcase classname="checkout" name="add-to-cart" time="1.21"/>
+    <testcase classname="checkout" name="apply-coupon" time="0.84">
+      <failure message="timeout">expected coupon banner, got nothing</failure>
+    </testcase>
+    <testcase classname="checkout" name="place-order" time="2.10"/>
+  </testsuite>
+  <testsuite name="login" tests="2">
+    <testcase classname="login" name="standard-user" time="0.92"/>
+    <testcase classname="login" name="locked-user" time="0.45"/>
+  </testsuite>
+</testsuites>

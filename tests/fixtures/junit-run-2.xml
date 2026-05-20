@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="checkout" tests="3" failures="2">
+    <testcase classname="checkout" name="add-to-cart" time="1.34"/>
+    <testcase classname="checkout" name="apply-coupon" time="0.91"/>
+    <testcase classname="checkout" name="place-order" time="2.30">
+      <failure message="500">order endpoint returned 500</failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="login" tests="2">
+    <testcase classname="login" name="standard-user" time="0.95"/>
+    <testcase classname="login" name="locked-user" time="0.51">
+      <failure message="timeout">login button stayed enabled</failure>
+    </testcase>
+  </testsuite>
+</testsuites>
